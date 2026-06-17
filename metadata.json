@@ -1,0 +1,6 @@
+{
+  "name": "ARCH-TYPE",
+  "description": "Industrial Minimalism Streetwear & 3D Interactive Collections Viewer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
